@@ -1,2 +1,2 @@
-# Basic diagram of my homelab
-<img width="586" height="710" alt="Screenshot 2026-04-02 at 21-13-38 Untitled Diagram drawio html" src="https://github.com/user-attachments/assets/c492e5cb-82da-47fd-a0e1-d80bfb1e772d" />
+# Basic diagram of my home lab
+<img width="563" height="686" alt="Home_lab drawio" src="https://github.com/user-attachments/assets/ab7ba1d7-6ba0-498a-8e01-f607681d4fc9" />
